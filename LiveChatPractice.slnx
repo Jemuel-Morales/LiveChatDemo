@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.build.props" />
+    <File Path="global.json" />
+    <File Path="nuget.config" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="LiveChat.Api/LiveChat.Api.csproj" />
+    <Project Path="LiveChat.Client.WPF/LiveChat.Client.WPF.csproj" Id="fa708b4c-7f73-4e43-a469-5af84c6f37d3" />
+    <Project Path="LiveChat.Contracts/LiveChat.Contracts.csproj" Id="e3bd9a92-b34c-4bda-b93d-94a3d3480312" />
+    <Project Path="LiveChat.Domain/LiveChat.Domain.csproj" />
+    <Project Path="LiveChat.Infrastructure/LiveChat.Infrastructure.csproj" />
+  </Folder>
+</Solution>
